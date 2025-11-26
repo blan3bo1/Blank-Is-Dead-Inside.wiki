@@ -1,6 +1,6 @@
 #Esign 
 
-Esign | Etisalat - Emirates Telecommunications Corporation
+Esign | Etisalat - Emirates Telecommunications Corporation  ✅
 https://api.khoindvn.eu.org/k1Ycos
  
 Esign | China National Heavy Duty Truck Group Co., Ltd. 
